@@ -1,0 +1,5 @@
+{"email":"johnonyumaudu@gmail.com","password":"Onyuma@2019"}
+{"email":"johnonyumaudu@gmail.com","password":"Onyuma@2019"}
+{"email":"johnonyumaudu@gmail.com","password":"Onyuma@2019"}
+{"email":"johnonyumaudu@gmail.com","password":"Onyuma@2019"}
+{"name":"Agada Hosanna","email":"agadahosanna@gmail.com"}

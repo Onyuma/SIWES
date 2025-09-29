@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  /* background-color:  #10172a; */
+  background-color: #ac0303;
+}
+
+@theme {
+  --animate-onyuma: bounce 2.5s infinite;
+}
+@layer utilities {
+  .home {
+    color: gold;
+  }
+}
+
+@layer components {
+  .heading {
+    color: red;
+    background-color: white;
+  }
+}

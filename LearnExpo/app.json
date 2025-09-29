@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "OPay Clone",
+    "slug": "LearnExpo",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/images/opaylogo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "backgroundColor": "#10172a",
+    "fontWeight": "900",
+    "splash": {
+      "image": "./assets/images/opaylogo.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#10172a"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/opaylogo.png",
+        "backgroundColor": "#10172a"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": ["expo-font"]
+  }
+}
